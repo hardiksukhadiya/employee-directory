@@ -1,2 +1,2 @@
 # employee-directory
-Employee directly dashboard
+ReactJS  + tailwind css 
